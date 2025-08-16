@@ -2,17 +2,16 @@
 
 ## Informações Gerais
 
-Nome:
-Matricula:
+Nome: Christiano Gonçalves Araujo
+Matricula: 900008
 
 ## Tela de inspeção com navegador
 
-`<Coloque aqui o print da tela de inspeção do seu navegador>`
+![Print Navegador](images/print-network.png)
 
 ## Tela de projeto no Replit
 
-`<Coloque aqui o print da tela do projeto no Replit>`
-
+![Print Replit](images/Print-Replit.png)
 
 ## Orientações sobre Linguagem MarkDown
 
